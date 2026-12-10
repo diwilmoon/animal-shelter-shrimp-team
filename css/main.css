@@ -1,0 +1,33 @@
+@import './header.css';
+@import './hero.css';
+@import './adoption.css';
+@import './support.css';
+@import './reviews.css';
+@import './suggestion.css';
+@import './following.css';
+:root {
+    --primary-color-light-blue: #D2E2EC;
+    --primary-color-dark-blue: #79A3C3;
+    --primary-color-brown:#3E3630;
+    --primary-color-light-pink:#EBCDB7;
+    --primary-color-light-yellow:#FCF7DF;
+    
+}
+
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+li {
+    list-style: none;
+}
+
+button {
+    border: none;
+    outline: none;
+}
