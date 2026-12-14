@@ -5,20 +5,42 @@
 @import './reviews.css';
 @import './suggestion.css';
 @import './following.css';
+@import './footer.css';
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montenegrin+Gothic+One&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montenegrin+Gothic+One&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+/* Coiny Inter */
+
 :root {
-    --primary-color-light-blue: #D2E2EC;
-    --primary-color-dark-blue: #79A3C3;
-    --primary-color-brown:#3E3630;
-    --primary-color-light-pink:#EBCDB7;
-    --primary-color-light-yellow:#FCF7DF;
-    
+    /* Primary colors */
+    --color-primary: #79A3C3;
+    --color-primary-light: #D2E2EC;
+
+    /* Text colors */
+    --color-text-primary: #3E3630;
+    --color-text-secondary: #79A3C3;
+
+    /* Background colors */
+    --color-background: #FCF7DF;
+    --color-background-accent: #F8F4E8;
 }
 
 * {
     margin:0;
     padding: 0;
     box-sizing: border-box;
+  cursor: url('https://doka.guide/css/cursor/images/cat.png') 2 2, default;
 }
+
+*:focus, *:hover {
+    cursor: url('https://doka.guide/css/cursor/images/cat.png') 2 2, default;
+}
+  
+
 
 a {
     text-decoration: none;
@@ -30,4 +52,14 @@ li {
 button {
     border: none;
     outline: none;
+}
+
+[class*="_container"] {
+    max-width:88%;
+    margin: 0 auto;
+
+}
+
+main {
+    padding:80px;
 }
