@@ -5,7 +5,8 @@ const sections = [
   'support',
   'reviews',
   'suggestion',
-  'following'
+  'following',
+  'about'
 ];
 
 async function loadAllSections() {

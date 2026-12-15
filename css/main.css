@@ -6,6 +6,7 @@
 @import './suggestion.css';
 @import './following.css';
 @import './footer.css';
+@import './about.css';
 
 
 
@@ -62,4 +63,9 @@ button {
 
 main {
     padding:80px;
+}
+
+button:hover {
+background-color:#6495ED;
+transition: background-color 0.3s ease-out;
 }
